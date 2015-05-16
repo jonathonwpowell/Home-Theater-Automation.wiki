@@ -1,4 +1,6 @@
 ##Important Links
+These are links to websites & tools I have referenced throughout the project
+
 [Adafruit IR Walkthrough](https://learn.adafruit.com/ir-sensor/reading-ir-commands) - Information about receiving and sending IR signals 
 
 [GPIO & Device Tree Tutorial](http://derekmolloy.ie/gpios-on-the-beaglebone-black-using-device-tree-overlays/) - Very helpful in understanding how to input and output using GPIO pins 
